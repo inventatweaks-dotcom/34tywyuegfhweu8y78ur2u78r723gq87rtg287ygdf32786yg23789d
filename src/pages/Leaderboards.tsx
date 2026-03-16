@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import GlassContainer from "../components/Global/GlassContainer";
-import { ChevronLeft, ChevronRight, Trophy, User } from "lucide-react";
+import { ChevronLeft, ChevronRight, Trophy } from "lucide-react";
 import { useAuthStore } from "@/zustand/AuthStore";
 import Inventa from "@/inventa";
 
@@ -75,13 +75,13 @@ const Leaderboards: React.FC = () => {
     }
   };
 
-  const goToUserRankPage = () => {
-    if (!userRank?.rank || userRank.rank <= 0) return;
-    const targetPage = Math.ceil(userRank.rank / pageLimit);
-    if (targetPage >= 1 && targetPage <= totalPages) {
-      setPage(targetPage);
-    }
-  };
+  // const goToUserRankPage = () => {
+  //   if (!userRank?.rank || userRank.rank <= 0) return;
+  //   const targetPage = Math.ceil(userRank.rank / pageLimit);
+  //   if (targetPage >= 1 && targetPage <= totalPages) {
+  //     setPage(targetPage);
+  //   }
+  // };
 
   return (
     <div className="min-h-screen p-8">
