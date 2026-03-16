@@ -1,0 +1,22 @@
+{
+  "description": "OAuth2 and Server Configuration for Project Inventa Launcher",
+  "version": "1.0.0",
+  "discord": {
+    "clientId": "",
+    "clientSecret": "",
+    "redirectUri": "",
+    "instructions": "Fill in your Discord OAuth2 credentials here. Get them from https://discord.com/developers/applications"
+  },
+  "server": {
+    "port": 3001,
+    "jwtSecret": "change-this-to-a-random-secret-in-production"
+  },
+  "howToGetDiscordCredentials": {
+    "step1": "Go to https://discord.com/developers/applications",
+    "step2": "Create a new application or select existing one",
+    "step3": "Go to OAuth2 tab",
+    "step4": "Add a redirect to 'http://YOUR_SERVER_IP:3001/api/auth'",
+    "step5": "Copy Client ID and Client Secret",
+    "step6": "Paste them in this config file"
+  }
+}

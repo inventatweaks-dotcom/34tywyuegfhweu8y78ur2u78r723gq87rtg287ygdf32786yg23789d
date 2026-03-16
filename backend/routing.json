@@ -1,0 +1,43 @@
+{
+  "description": "Custom routing configuration for Project Inventa Launcher",
+  "version": "1.0.0",
+  "domain": "inventaservices.xyz",
+  "routes": {
+    "auth": {
+      "url": "https://inventaservices.xyz/api/auth",
+      "name": "Authentication",
+      "description": "Discord OAuth2 authentication endpoint"
+    },
+    "public": {
+      "url": "https://inventaservices.xyz/api/public",
+      "name": "Public API",
+      "description": "Public endpoints like online count"
+    },
+    "account": {
+      "url": "https://inventaservices.xyz/api/auth/me",
+      "name": "Account",
+      "description": "User account information endpoint"
+    },
+    "oauth": {
+      "url": "https://inventaservices.xyz/api/auth",
+      "name": "OAuth",
+      "description": "OAuth callback endpoint"
+    },
+    "leaderboards": {
+      "url": "https://inventaservices.xyz/api/leaderboard",
+      "name": "Leaderboards",
+      "description": "Global and seasonal leaderboards"
+    },
+    "tournaments": {
+      "url": "https://inventaservices.xyz/api/tournaments",
+      "name": "Tournaments",
+      "description": "Tournament events and sessions"
+    },
+    "rewards": {
+      "url": "https://inventaservices.xyz/api/rewards",
+      "name": "Rewards",
+      "description": "Monthly rewards and milestones"
+    }
+  },
+  "instructions": "Replace https://inventaservices.xyz with your actual server URL when hosting"
+}
